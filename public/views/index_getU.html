@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/sweetalert2.min.css">
+    <title>LOGIN</title>
+</head>
+<body>
+    <div class="container">
+
+        <div class="centrar">
+            
+                <div id="cajaform" class="mt-3">
+            <h2 class="my-3">Consultar usuario por nombre</h2>
+            <form id="formuget">
+                <div class="row mb-3">
+                    <label for="dato1" class="col-sm-2 col-form-label">Nombre de usuario:</label>
+                    <div class="col-sm-10">
+                    <input type="text" class="form-control" id="nombreu" name="nombreu">
+                    <button type="button" class="btn btn-primary mt-3" id="enviaru">Consultar</button> 
+                    </div>
+                </div>
+            </form>
+
+            <div id="infoget" class="mt-4">
+                <table class="table" id="datostabla">
+                    <thead>
+                        <tr id="encabezados">
+                            <th scope="col">Id</th>
+                            <th scope="col">Nombres</th>
+                            <th scope="col">Nombre de usuario</th>
+                            <th scope="col">Contraseña</th>
+                            <th scope="col">Correo</th>
+                            <th scope="col">Telefono</th>
+                            <th scope="col">Rol</th>
+                            <th scope="col">Foto</th>
+                        </tr>
+                    </thead>
+                    <tbody >
+                        <tr>
+                            <td scope="row" id="idu"></td>
+                            <td id="nombresu"></td>
+                            <td id="nombreusuariou"></td>
+                            <td id="passwordu"></td>
+                            <td id="correou"></td>
+                            <td id="telefonou"></td>
+                            <td id="rolu"></td>
+                            <td id="fotou"></td>
+                        </tr>
+                    </tbody>
+                </table>
+                </div>
+                <div><h4 id="exito"></h4></div>
+                <div><h4 id="error"></h4></div>
+
+        </div>
+                
+        </div>
+        
+    </div>
+    
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <script src="../js/sweetalert2.all.min.js"></script>
+    <script src="../js/scriptgetU.js"></script>
+</body>
+</html>

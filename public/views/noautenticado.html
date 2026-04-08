@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <title>LOGIN</title>
+</head>
+<body>
+    <div class="container">
+
+        <div class="centrar">
+            <div class="card p-4 text-center">
+                <div style="z-index: 1; position: relative;">
+                    <img src="../assets/img/unauthorized.png" alt="" class="mb-3">
+                </div>
+                <div style="z-index: 2; position: absolute; transform: translateX(150%); top: 10%;">
+                    <h3 class="text-danger mb-3">Acceso No Autorizado</h3>
+                    <p class="mb-4">No tienes permisos para acceder a este recurso. Por favor, inicia sesión.</p>
+                    <a href="../index.html" class="btn btn-primary" id="login">
+                        <span class="textol">Ir al Login</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+
+    <script>
+        document.getElementById('login').addEventListener('click', (e) =>{
+            e.preventDefault()
+            iralogin()
+        })
+
+        function iralogin(){
+            window.location.href = '/'
+        }
+    </script>
+    
+</body>
+</html>

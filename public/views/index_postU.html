@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="../css/sweetalert2.min.css" rel="stylesheet">
+    <title>LOGIN</title>
+</head>
+<body>
+    <div class="container">
+
+        <div class="centrar">
+            <h1>Registro de Usuarios:</h1>
+                <form id="enviardatosu" enctype="multipart/form-data">
+                <!-- <input type="text" class="form-control margincajas" id="idu" name="idu" value=""> -->
+                <input type="text" class="form-control margincajas" id="nombresu" name="nombresu" placeholder="Nombres y apellidos" value="">
+                <input type="text" class="form-control margincajas" id="nombreusu" name="nombreusu" placeholder="Nombre de usuario"></textarea>
+                <input type="password" class="form-control margincajas" id="contrau" name="contrau" placeholder="Contraseña" value="">
+                <input type="mail" class="form-control margincajas" id="correou" name="correou" placeholder="Correo electrónico" value="">
+                <input type="text" class="form-control margincajas" id="telefonou" name="telefonou" placeholder="Telefono de contacto" value="">
+                <input type="text" class="form-control margincajas" id="perfilu" name="perfilu" placeholder="Perfil del usuario" value="">
+                <label for="imagenu" class="col-form-label">Foto de perfil:</label>
+                    <input type="file" class="form-control" id="imagenu" name="imagenu">
+                <input type="button" id="registraru" class="btn btn-primary textol margincajas" value="Registrar" style="width: 100%;">
+            </form>
+        </div>
+        
+    </div>
+    <div id="contenido"></div>
+    
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <script src="../js/sweetalert2.all.min.js"></script>
+    <script src="../js/scriptpostu.js"></script>
+</body>
+</html>

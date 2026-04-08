@@ -1,0 +1,42 @@
+[
+    {
+        "id": 8,
+        "nombres": "Fredy Rojas",
+        "nombreusuario": "ferojash",
+        "password": "$2b$10$2mLqh90xuYGMQb5HUGovleV3Lc/IvRuf.EAAi4cEoPMX5b2dJ2Csu",
+        "correo": "fredy@correo.com",
+        "telefono": "31131313",
+        "rol": "Admin",
+        "foto": "public\\assets\\fotoperfil\\ferojash\\ferojash1758858123933.png"
+    },
+    {
+        "id": 9,
+        "nombres": "Sandra Duarte",
+        "nombreusuario": "sandradu",
+        "password": "$2b$10$CrJFF8x5Hd5zgY2hgieO0uCDvUHgT69terutLN3gGIBRNqXiAhQ02",
+        "correo": "sandra@correo.com",
+        "telefono": "1313131",
+        "rol": "User",
+        "foto": "public\\assets\\fotoperfil\\sandradu\\sandradu1758862749144.png"
+    },
+    {
+        "id": 10,
+        "nombres": "Mario Leon",
+        "nombreusuario": "mariole",
+        "password": "$2b$10$i4on.3OHPc.PsB3.mobpBeVLE39B9HXQsy.90XYm5lndbFwJRdlY.",
+        "correo": "mario@correo.com",
+        "telefono": "1313131312",
+        "rol": "User",
+        "foto": "public\\assets\\fotoperfil\\mariole\\mariole1759284681836.png"
+    },
+    {
+        "id": 11,
+        "nombres": "Carlos Quintero",
+        "nombreusuario": "carlosq",
+        "password": "$2b$10$ahe1XIXDoDi0IiuyXIaR3eOLg6MjzhnUjiIRzpJ0W.aKCA5qEp1HW",
+        "correo": "carlos@correo.com",
+        "telefono": "3255214452",
+        "rol": "Admin",
+        "foto": "public\\assets\\fotoperfil\\carlosq\\carlosq1760920372344.png"
+    }
+]

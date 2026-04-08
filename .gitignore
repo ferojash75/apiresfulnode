@@ -1,0 +1,12 @@
+#Dependencias
+node_modules/
+
+#variables de entorno
+.env
+
+#Archivos del sistema
+.DS_Store
+Thumbs.db
+
+#Archivos del editor
+.vscode/

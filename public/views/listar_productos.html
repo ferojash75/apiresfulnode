@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/sweetalert2.min.css">
+    
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css" />
+    
+    <title>LOGIN</title>
+</head>
+<body>
+    <div class="container">
+
+        <div class="centrar">
+
+            <h2 class="my-3">Consultar productos</h2>
+            <div id="cajaform" class="mt-3">
+                <form id="formuget">
+                    <div class="row mb-3">
+                        <div class="col-sm-10">
+                        <button type="button" class="btn btn-primary mt-3" id="listar">Listar productos</button> 
+                        </div>
+                    </div>
+                    
+                </form>
+            </div>
+
+            <div id="infoget" class="mt-4">
+                <table class="table" id="tablaDatos">
+                    <thead>
+                        <tr id="encabezados">
+                        <th scope="col">Id</th>
+                        <th scope="col">Nombre</th>
+                        <th scope="col">Descripcion</th>
+                        <th scope="col">Precio</th>
+                        <th scope="col">Cantidad</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbodyDatos">
+                        
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+        
+    </div>
+    
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+
+    <script src="./js/sweetalert2.all.min.js"></script>
+    <script src="../js/scriptlistar.js"></script>
+</body>
+</html>

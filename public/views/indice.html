@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <title>LOGIN</title>
+</head>
+<body>
+    <div class="container">
+
+        <div class="centrar">
+            <h1>Bienvenido al módulo de <span class="textol">PRODUCTOS</span>:</h1>
+            <h2 id="nombreUsuario" class="textol"></h2>
+            <div class="opciones my-3">
+            <a>
+                <button type="button" class="btn btn-primary itemsmenu" id="consulta" data-value="consultar">
+                            <div class="textol">Consultar Producto</div>
+                            <img class="p-2" src="../assets/Consultar.png" alt="">
+                </button>
+            </a>
+            <a>
+                <button type="button" class="btn btn-primary itemsmenu" id="registro" data-value="registrar">
+                            <div class="textol">Registrar Producto</div>
+                            <img class="p-2" src="../assets/RegistrarP.png" alt="">
+                </button>
+            </a>
+            <a>
+                <button type="button" class="btn btn-primary itemsmenu" id="editar" data-value="actualizar">
+                            <div class="textol">Actualizar Productos</div>
+                            <img class="p-2" src="../assets/EditarP.png" alt="">
+                </button>
+            </a>
+            <a>
+                <button type="button" class="btn btn-primary itemsmenu" id="eliminar" data-value="eliminar">
+                            <div class="textol">Eliminar Productos</div>
+                            <img class="p-2" src="../assets/EliminarP.png" alt="">
+                </button>
+            </a>
+            <a>
+                <button type="button" class="btn btn-primary itemsmenu" id="listarP" data-value="listarP">
+                            <div class="textol">Listar Productos</div>
+                            <img class="p-2" src="../assets/listar.png" alt="">
+                </button>
+            </a>
+            </div>
+            <button type="button" class="btn btn-primary" id="logout">
+                        <div class="textol">Cerrar Sesión</div>
+            </button>
+        </div>
+        
+    </div>
+    <div id="contenido"></div>
+    
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <script src="../js/scriptindice.js"></script>
+    <script>
+        const parametro = new URLSearchParams(window.location.search)
+        const usuario = parametro.get('usuario')
+        document.getElementById('nombreUsuario').textContent = usuario
+    </script>
+</body>
+</html>

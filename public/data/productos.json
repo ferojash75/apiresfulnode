@@ -1,0 +1,94 @@
+[
+    {
+        "id": 8,
+        "nombre": "Guayaba",
+        "descripcion": "Tipo pera",
+        "precio": "5800",
+        "cantidad": 30,
+        "fotos": []
+    },
+    {
+        "id": 10,
+        "nombre": "Manzana",
+        "descripcion": "Roja y Verde combinada",
+        "precio": 6500,
+        "cantidad": 30,
+        "fotos": []
+    },
+    {
+        "id": 12,
+        "nombre": "Mandarina",
+        "descripcion": "Arrayana",
+        "precio": "5000",
+        "cantidad": 50,
+        "fotos": []
+    },
+    {
+        "id": 13,
+        "nombre": "Kiwi",
+        "descripcion": "Por libra",
+        "precio": "6000",
+        "cantidad": 25,
+        "fotos": []
+    },
+    {
+        "id": 15,
+        "nombre": "Banano",
+        "descripcion": "Platano macho",
+        "precio": 3500,
+        "cantidad": 20,
+        "fotos": []
+    },
+    {
+        "id": 16,
+        "nombre": "Arroz",
+        "descripcion": "Padi",
+        "precio": 5200,
+        "cantidad": 50,
+        "fotos": []
+    },
+    {
+        "id": 17,
+        "nombre": "Cebolla",
+        "descripcion": "Cabezona roja",
+        "precio": "3800",
+        "cantidad": 50,
+        "fotos": []
+    },
+    {
+        "id": 18,
+        "nombre": "Frambuesa",
+        "descripcion": "Seleccionadas para ofrecer un sabor superior",
+        "precio": 10500,
+        "cantidad": 50,
+        "fotos": [
+            "Frambuesa1759288636481.jpeg",
+            "Frambuesa1759288636482.jpeg",
+            "Frambuesa1759288636483.jpeg"
+        ]
+    },
+    {
+        "id": 19,
+        "nombre": "Pera",
+        "descripcion": "Lisa y delgada, de color verde, amarillo, café o rojizo",
+        "precio": 6800,
+        "cantidad": 50,
+        "fotos": [
+            "Pera1759292395083.jpeg",
+            "Pera1759292395084.jpeg",
+            "Pera1759292395085.jpeg"
+        ]
+    },
+    {
+        "id": 20,
+        "nombre": "Papa",
+        "descripcion": "Pastuza",
+        "precio": "5000",
+        "cantidad": 50,
+        "fotos": [
+            "Papa1761619108405.jpeg",
+            "Papa1761619108406.png",
+            "Papa1761619108408.jpeg"
+        ]
+    }
+]
